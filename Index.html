@@ -2,11 +2,35 @@
 <html lang="nl">
 <head>
   <meta charset="UTF-8">
-  <title>BPT Elspeet Zello</title>
-  <!-- Direct redirect naar Zello-app -->
-  <meta http-equiv="refresh" content="0; url=zello://channel/BPT%20Elspeet">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zello openen</title>
 </head>
-<body>
-  <p>Als de app niet automatisch opent, <a href="https://zello.com/channels/k/fJ8Xw" target="_blank">klik hier</a> om het kanaal te openen.</p>
+
+<body style="font-family: Arial, sans-serif; text-align: center; padding-top: 40px;">
+
+<h2>🔊 Zello openen…</h2>
+<p>Even geduld, de Zello-app wordt gestart.</p>
+
+<script>
+  // Zello deep link
+  const zelloLink = "zello://channel/BPT%20Elspeet";
+  const fallbackLink = "https://zello.com/BPT%20Elspeet";
+
+  // Open Zello app
+  window.location.href = zelloLink;
+
+  // Fallback naar web als app niet opent
+  setTimeout(() => {
+    window.location.href = fallbackLink;
+  }, 1200);
+</script>
+
+<noscript>
+  <p>
+    JavaScript is uitgeschakeld.<br>
+    <a href="https://zello.com/BPT%20Elspeet">Open Zello handmatig</a>
+  </p>
+</noscript>
+
 </body>
 </html>
